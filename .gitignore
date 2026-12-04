@@ -24,6 +24,7 @@ wireguard-ui
 wireguard-ui-v*
 wireguard-ui-linux-*
 bin/
+dist/
 *.db
 *.db-wal
 *.db-shm
